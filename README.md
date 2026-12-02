@@ -15,7 +15,7 @@ The full module-by-module audit against the original JAR lives in [`RECONSTRUCTI
 
 ```bat
 :: Windows
-.\gradlew.bat build
+gradlew build
 
 :: Linux / macOS
 ./gradlew build
