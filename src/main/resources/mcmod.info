@@ -1,0 +1,11 @@
+[
+  {
+    "modid": "backdoored",
+    "name": "Backdoored",
+    "description": "Rebuilt client utilities for Minecraft 1.12.2.",
+    "version": "1.6-rebuilt",
+    "mcversion": "1.12.2",
+    "authorList": ["keplerqq", "cookiedragon234", "Tigermouthbear", "Carbolemons"],
+    "credits": "Prelives, X0Z0, and keplerqq (source code reconstruction)"
+  }
+]
