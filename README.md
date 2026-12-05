@@ -120,5 +120,5 @@ See [`RECONSTRUCTION.md`](RECONSTRUCTION.md) for the complete status table of ev
 
 ## Credits
 
-- Original authors: **keplerqq**, **cookiedragon234**, **Tigermouthbear**, **Carbolemons**
-- Credits: Prelives, X0Z0, and keplerqq (source code reconstruction)
+- Original authors: **cookiedragon234**, **Tigermouthbear**, **Carbolemons**
+- Source code reconstruction: keplerqq
