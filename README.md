@@ -1,3 +1,5 @@
+![ClickGUI](clickgui_backdoored1.6.jpg)
+
 # Backdoored 1.6 (Rebuild)
 
 A rebuilt, client-side **Minecraft 1.12.2 Forge** mod that reconstructs the *Backdoored 1.6* utility client.
